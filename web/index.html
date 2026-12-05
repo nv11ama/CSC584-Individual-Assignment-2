@@ -1,0 +1,105 @@
+
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Student Profile Management System</title>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+        <style>
+            body {
+                font-family: Arial, sans-serif;
+                background-color: #e6f5ff;
+                margin: 0;
+                padding: 30px;
+            }
+
+            .container {
+                width: 500px;
+                margin: auto;
+                background: white;
+                padding: 30px;
+                border-radius: 10px;
+                box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+            }
+
+            h2 {
+                text-align: center;
+                color: #191970;
+            }
+
+            label {
+                display: block;
+                margin-top: 15px;
+                font-weight: bold;
+            }
+
+            input, textarea {
+                width: 100%;
+                padding: 10px;
+                margin-top: 5px;
+                box-sizing: border-box;
+                border: 1px solid #ccc;
+                border-radius: 5px;
+            }
+
+            textarea {
+                height: 90px;
+                resize: vertical;
+            }
+
+            button {
+                width: 100%;
+                padding: 12px;
+                margin-top: 20px;
+                background-color: #345995;
+                color: white;
+                border: none;
+                border-radius: 5px;
+                cursor: pointer;
+            }
+
+            button:hover {
+                background-color: #243f70;
+            }
+        </style>
+    </head>
+
+    <body>
+
+        <div class="container">
+
+            <h2>Student Profile Form</h2>
+
+            <form action="ProfileServlet" method="POST">
+
+                <label>Student ID:</label>
+                <input type="text" name="studentID" required>
+
+                <label>Full Name:</label>
+                <input type="text" name="name" required>
+
+                <label>Programme:</label>
+                <input type="text" name="programme" required>
+
+                <label>Email:</label>
+                <input type="email" name="email" required>
+
+                <label>Hobbies:</label>
+                <input type="text" name="hobbies" required>
+
+                <label>Introduction:</label>
+                <textarea name="introduction" required></textarea>
+
+                <button type="submit">Submit Profile</button>
+
+            </form>
+            
+            <p style="text-align:center;">
+                <a href="ProfileServlet">View All Profiles</a>
+            </p>
+
+        </div>
+
+    </body>
+</html>
